@@ -1,1 +1,1 @@
-Welcome to the DungeonClicker wiki!
+![image](https://github.com/Kil3ma/DungeonClicker/assets/10407890/ea9d36b8-d452-4f36-82eb-13916067bc85)
