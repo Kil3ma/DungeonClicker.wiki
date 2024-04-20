@@ -18,3 +18,6 @@
 4. **Progresja i Trudność**:
 * Z każdym nowym poziomem plansza staje się większa, a myszy bardziej przebiegłe.
 * Wraz z postępem w grze, gracze odblokowują bardziej złożone pułapki i przedmioty, co umożliwia tworzenie bardziej skomplikowanych i skutecznych strategii.
+
+### # Cel Gry:
+Celem gry jest złapanie jak największej liczby myszy, zanim uciekną do swojej dziury. Każdy poziom jest trudniejszy i wymaga od gracza większej strategii i przemyślenia.
